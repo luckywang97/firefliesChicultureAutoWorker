@@ -1,10 +1,5 @@
 # firefliesChicultureAutoWorker
 
-![Location](https://img.shields.io/badge/Made_by_🇭🇰-Behind_the_GFW-red)
-![FK GFW](https://img.shields.io/badge/F**K_GFW-FURIOUS_about_the_network_latency-black)
-
-![VS Code](https://img.shields.io/badge/IDE-VS%20Code-007ACC)
-![Antigravity](https://img.shields.io/badge/IDE-Google_Antigravity-202124)
 ![AI Assisted](https://img.shields.io/badge/Claude-Opus_Assisted-D97757?logo=anthropic&logoColor=white)
 
 ![C](https://img.shields.io/badge/C-11-A8B9CC?logo=c&logoColor=white)
