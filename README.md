@@ -30,7 +30,7 @@
 
 ```bash
 # 1. 克隆專案
-git clone https://github.com/132DC5B/firefliesChicultureAutoWorker.git
+git clone https://github.com/luckywang97/firefliesChicultureAutoWorker.git
 cd firefliesChicultureAutoWorker
 
 # 2. 設定並建置（Release）
